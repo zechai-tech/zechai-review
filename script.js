@@ -57,6 +57,15 @@ const outlets = {
     googleReviewUrl: "https://search.google.com/local/writereview?placeid=ChIJlTOHfI89pjsRjNoF1E9-HHM",
     // Centralized WhatsApp Number for feedback
     whatsapp: "919946671044"
+  },
+  "perinthalmanna": {
+    id: "perinthalmanna",
+    name: "Zechai Perinthalmanna",
+    shortName: "Perinthalmanna",
+    // Direct Google Review Form URL (Works on both desktop and mobile)
+    googleReviewUrl: "https://search.google.com/local/writereview?placeid=ChIJKR9eRyXNpzsRPDVhv9LqEBg",
+    // Centralized WhatsApp Number for feedback
+    whatsapp: "919946671044"
   }
 };
 
